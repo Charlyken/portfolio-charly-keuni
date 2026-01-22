@@ -34,9 +34,8 @@
 
 ## 📖 À propos
 
-Ce projet n'est pas seulement un portfolio visuel ; c'est une démonstration d'une approche **"Staff Engineer"** appliquée au Frontend. Conçu pour présenter mon parcours et mes compétences, il rejette le *"Vibe Coding"* au profit d'une structure rigoureuse, modulaire et typée.
-
-L'objectif technique était de maîtriser l'écosystème React moderne (Hooks, Context API) et le moteur CSS Tailwind v4, tout en préparant le terrain pour une future intégration avec un backend.
+Ce projet présente un prototype de mon portfolio à venir.
+L'objectif technique était de maîtriser l'écosystème React moderne (Hooks, Context API) et le moteur CSS Tailwind, tout en préparant le terrain pour une future intégration avec un backend.
 
 ## 🎥 Démonstration
 
@@ -49,7 +48,7 @@ L'objectif technique était de maîtriser l'écosystème React moderne (Hooks, C
 ## ✨ Fonctionnalités
 
 ### 🎨 UI/UX & Design System
-* **Dark Mode Natif :** Gestion de thème intelligente via Context API et Tailwind (stratégie `class` & `color-scheme`).
+* **Dark Mode Natif :** Gestion de thème intelligente via Context API et Tailwind.
 * **Responsive Design :** Approche "Mobile First" stricte assurant une compatibilité parfaite du mobile au desktop.
 * **Composants Atomiques :** Architecture visuelle basée sur des briques réutilisables (`Card`, `Badge`, `Button`).
 
@@ -104,7 +103,6 @@ Le projet suit les principes de séparation des responsabilités (**SRP**) et d'
 
 - [ ] **Backend Integration :** Connecter le portfolio à une API pour rendre les projets dynamiques.
 - [ ] **Internationalisation (i18n) :** Ajout du support Anglais/Français.
-- [ ] **CI/CD :** Pipeline GitHub Actions pour le déploiement automatique.
 
 ---
 
