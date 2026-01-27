@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✨ Portfolio Charly Keuni
+# ✨ Portfolio Charly Keuni - bêta
 
 <p>
   <strong>Une vitrine professionnelle construite avec React, TypeScript et Tailwind CSS.</strong>
