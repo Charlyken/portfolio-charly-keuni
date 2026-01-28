@@ -107,5 +107,5 @@ Le projet suit les principes de séparation des responsabilités (**SRP**) et d'
 ---
 
 <div align="center">
-  <i><small>Développé avec ☕ et rigueur par <a href="https://github.com/charlyken">Charly Keuni</a></small></i>
+  <i><small>Développé par <a href="https://github.com/charlyken">Charly Keuni</a></small></i>
 </div>
